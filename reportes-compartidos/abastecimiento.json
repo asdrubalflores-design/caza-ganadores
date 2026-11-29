@@ -1,7 +1,7 @@
 {
-  "generado": "2026-11-28T01:26:40",
+  "generado": "2026-11-29T01:26:13",
   "stock_export": {
-    "fecha": "2026-11-28T01:03:18",
+    "fecha": "2026-11-29T01:03:04",
     "antiguedad_horas": 0.4
   },
   "nota": "Backorder NO va aqui: se saca de Shopify (tags Dropi Sync Error) y la Mac lo consulta directo por su conector.",
@@ -10,7 +10,7 @@
       "producto_id": 47820,
       "nombre": "Camara Triple SafeDrive",
       "familia": "camara",
-      "unidades": 89
+      "unidades": 83
     },
     {
       "producto_id": 44928,
@@ -46,7 +46,7 @@
       "unidades_pendientes": 25,
       "estado": "entregado",
       "entregado_en_dropi": "2026-11-23",
-      "dias_esperando_carga": 5,
+      "dias_esperando_carga": 6,
       "guias": [
         "MELI"
       ]
@@ -59,7 +59,7 @@
       "unidades_pendientes": 17,
       "estado": "entregado",
       "entregado_en_dropi": "2026-11-23T16:36",
-      "dias_esperando_carga": 5,
+      "dias_esperando_carga": 6,
       "guias": [
         "JMX601134860875"
       ]
@@ -72,7 +72,7 @@
       "unidades_pendientes": 99,
       "estado": "entregado",
       "entregado_en_dropi": "2026-11-25T17:03",
-      "dias_esperando_carga": 3,
+      "dias_esperando_carga": 4,
       "guias": [
         "JMX601138262720",
         "JMX601139255184",
@@ -109,10 +109,14 @@
       "producto": "bocinas",
       "familia": null,
       "unidades_pendientes": 99,
-      "estado": "pendiente_guia",
+      "estado": "en_transito",
       "entregado_en_dropi": null,
       "dias_esperando_carga": null,
-      "guias": []
+      "guias": [
+        "JMX601144526931",
+        "JMX601139619466",
+        "JMX601146039884"
+      ]
     },
     {
       "rem": 65,
@@ -197,9 +201,9 @@
   ],
   "totales_por_familia": {
     "camara": {
-      "cargado": 89,
+      "cargado": 83,
       "pipeline": 222,
-      "total_disponible": 311
+      "total_disponible": 305
     },
     "dientes": {
       "cargado": 135,
