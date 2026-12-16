@@ -1,7 +1,7 @@
 {
-  "generado": "2026-11-30T01:27:39",
+  "generado": "2026-12-16T01:28:31",
   "stock_export": {
-    "fecha": "2026-11-30T01:03:19",
+    "fecha": "2026-12-16T01:03:30",
     "antiguedad_horas": 0.4
   },
   "nota": "Backorder NO va aqui: se saca de Shopify (tags Dropi Sync Error) y la Mac lo consulta directo por su conector.",
@@ -10,19 +10,19 @@
       "producto_id": 47820,
       "nombre": "Camara Triple SafeDrive",
       "familia": "camara",
-      "unidades": 80
+      "unidades": 97
     },
     {
       "producto_id": 44928,
       "nombre": "Dientes/Polvo (prov. A)",
       "familia": "dientes",
-      "unidades": 130
+      "unidades": 142
     },
     {
       "producto_id": 55146,
       "nombre": "Dientes/Polvo (prov. B)",
       "familia": "dientes",
-      "unidades": 5
+      "unidades": 6
     },
     {
       "producto_id": 52143,
@@ -39,87 +39,46 @@
   ],
   "pipeline": [
     {
-      "rem": 61,
-      "producto_id": 98706,
+      "rem": 72,
+      "producto_id": 99168,
       "producto": "bocinas",
       "familia": null,
-      "unidades_pendientes": 25,
-      "estado": "entregado",
-      "entregado_en_dropi": "2026-11-23",
-      "dias_esperando_carga": 7,
+      "unidades_pendientes": 51,
+      "estado": "en_transito",
+      "entregado_en_dropi": null,
+      "dias_esperando_carga": null,
       "guias": [
         "MELI"
       ]
     },
     {
-      "rem": 62,
+      "rem": 73,
       "producto_id": 99168,
       "producto": "bocinas",
       "familia": null,
-      "unidades_pendientes": 17,
-      "estado": "entregado",
-      "entregado_en_dropi": "2026-11-23T16:36",
-      "dias_esperando_carga": 7,
-      "guias": [
-        "JMX601134860875"
-      ]
-    },
-    {
-      "rem": 63,
-      "producto_id": 99168,
-      "producto": "bocinas",
-      "familia": null,
-      "unidades_pendientes": 99,
-      "estado": "entregado",
-      "entregado_en_dropi": "2026-11-25T17:03",
-      "dias_esperando_carga": 5,
-      "guias": [
-        "JMX601138262720",
-        "JMX601139255184",
-        "JMX601135676349"
-      ]
-    },
-    {
-      "rem": 57,
-      "producto_id": 47820,
-      "producto": "camara",
-      "familia": "camara",
-      "unidades_pendientes": 2,
-      "estado": "pendiente_guia",
-      "entregado_en_dropi": null,
-      "dias_esperando_carga": null,
-      "guias": []
-    },
-    {
-      "rem": 60,
-      "producto_id": 47820,
-      "producto": "camara",
-      "familia": "camara",
-      "unidades_pendientes": 50,
+      "unidades_pendientes": 51,
       "estado": "en_transito",
       "entregado_en_dropi": null,
       "dias_esperando_carga": null,
       "guias": [
-        "JMX601116330692"
+        "MELI"
       ]
     },
     {
-      "rem": 64,
+      "rem": 74,
       "producto_id": 99168,
       "producto": "bocinas",
       "familia": null,
-      "unidades_pendientes": 99,
+      "unidades_pendientes": 51,
       "estado": "en_transito",
       "entregado_en_dropi": null,
       "dias_esperando_carga": null,
       "guias": [
-        "JMX601144526931",
-        "JMX601139619466",
-        "JMX601146039884"
+        "MELI"
       ]
     },
     {
-      "rem": 65,
+      "rem": 75,
       "producto_id": 47820,
       "producto": "camara",
       "familia": "camara",
@@ -128,19 +87,18 @@
       "entregado_en_dropi": null,
       "dias_esperando_carga": null,
       "guias": [
-        "JMX601145238533"
+        "JMX601166828650",
+        "JMX601163774965",
+        "JMX601161834225",
+        "JMX601161115446",
+        "JMX601154371433",
+        "JMX601154344582",
+        "JMX601136220115",
+        "JMX601159179325",
+        "JMX601163990654",
+        "JMX601163997221",
+        "JMX601166203901"
       ]
-    },
-    {
-      "rem": 66,
-      "producto_id": 47820,
-      "producto": "camara",
-      "familia": "camara",
-      "unidades_pendientes": 71,
-      "estado": "pendiente_guia",
-      "entregado_en_dropi": null,
-      "dias_esperando_carga": null,
-      "guias": []
     }
   ],
   "discrepancias": [
@@ -170,45 +128,18 @@
       "faltan": 1,
       "estado": "faltan_unidades",
       "entregado_en_dropi": "2026-08-17"
-    },
-    {
-      "rem": 61,
-      "producto": "bocinas",
-      "enviadas": 25,
-      "cargadas": 0,
-      "faltan": 25,
-      "estado": "no_cargado",
-      "entregado_en_dropi": "2026-11-23"
-    },
-    {
-      "rem": 62,
-      "producto": "bocinas",
-      "enviadas": 17,
-      "cargadas": 0,
-      "faltan": 17,
-      "estado": "no_cargado",
-      "entregado_en_dropi": "2026-11-23T16:36"
-    },
-    {
-      "rem": 63,
-      "producto": "bocinas",
-      "enviadas": 99,
-      "cargadas": 0,
-      "faltan": 99,
-      "estado": "no_cargado",
-      "entregado_en_dropi": "2026-11-25T17:03"
     }
   ],
   "totales_por_familia": {
     "camara": {
-      "cargado": 80,
-      "pipeline": 222,
-      "total_disponible": 302
+      "cargado": 97,
+      "pipeline": 99,
+      "total_disponible": 196
     },
     "dientes": {
-      "cargado": 135,
+      "cargado": 148,
       "pipeline": 0,
-      "total_disponible": 135
+      "total_disponible": 148
     },
     "funda": {
       "cargado": 4,
