@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-19T01:25:58",
+  "generado": "2026-12-20T01:30:25",
   "stock_export": {
-    "fecha": "2026-12-19T01:02:08",
-    "antiguedad_horas": 0.4
+    "fecha": "2026-12-20T01:02:08",
+    "antiguedad_horas": 0.5
   },
   "nota": "Backorder NO va aqui: se saca de Shopify (tags Dropi Sync Error) y la Mac lo consulta directo por su conector.",
   "cargado_en_dropi": [
@@ -10,7 +10,7 @@
       "producto_id": 47820,
       "nombre": "Camara Triple SafeDrive",
       "familia": "camara",
-      "unidades": 86
+      "unidades": 85
     },
     {
       "producto_id": 44928,
@@ -132,9 +132,9 @@
   ],
   "totales_por_familia": {
     "camara": {
-      "cargado": 86,
+      "cargado": 85,
       "pipeline": 99,
-      "total_disponible": 185
+      "total_disponible": 184
     },
     "dientes": {
       "cargado": 148,
