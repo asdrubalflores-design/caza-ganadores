@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-23T01:27:40",
+  "generado": "2026-12-24T01:27:30",
   "stock_export": {
-    "fecha": "2026-12-23T01:02:57",
+    "fecha": "2026-12-24T01:03:14",
     "antiguedad_horas": 0.4
   },
   "nota": "Backorder NO va aqui: se saca de Shopify (tags Dropi Sync Error) y la Mac lo consulta directo por su conector.",
@@ -10,13 +10,13 @@
       "producto_id": 47820,
       "nombre": "Camara Triple SafeDrive",
       "familia": "camara",
-      "unidades": 79
+      "unidades": 94
     },
     {
       "producto_id": 44928,
       "nombre": "Dientes/Polvo (prov. A)",
       "familia": "dientes",
-      "unidades": 142
+      "unidades": 144
     },
     {
       "producto_id": 55146,
@@ -132,14 +132,14 @@
   ],
   "totales_por_familia": {
     "camara": {
-      "cargado": 79,
+      "cargado": 94,
       "pipeline": 99,
-      "total_disponible": 178
+      "total_disponible": 193
     },
     "dientes": {
-      "cargado": 148,
+      "cargado": 150,
       "pipeline": 0,
-      "total_disponible": 148
+      "total_disponible": 150
     },
     "funda": {
       "cargado": 4,
@@ -152,15 +152,5 @@
       "total_disponible": 1
     }
   },
-  "bodegas_chicas": [
-    {
-      "producto_id": 47820,
-      "variante": "",
-      "bodega": "BODEGA DROPI (Pirules)",
-      "saldo": 2,
-      "otras": {
-        "Dropi Monterrey": 77
-      }
-    }
-  ]
+  "bodegas_chicas": []
 }
