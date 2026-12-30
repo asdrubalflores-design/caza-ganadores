@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-29T01:27:47",
+  "generado": "2026-12-30T01:28:54",
   "stock_export": {
-    "fecha": "2026-12-29T01:02:54",
+    "fecha": "2026-12-30T01:03:20",
     "antiguedad_horas": 0.4
   },
   "nota": "Backorder NO va aqui: se saca de Shopify (tags Dropi Sync Error) y la Mac lo consulta directo por su conector.",
@@ -10,7 +10,7 @@
       "producto_id": 47820,
       "nombre": "Camara Triple SafeDrive",
       "familia": "camara",
-      "unidades": 158
+      "unidades": 154
     },
     {
       "producto_id": 44928,
@@ -132,9 +132,9 @@
   ],
   "totales_por_familia": {
     "camara": {
-      "cargado": 158,
+      "cargado": 154,
       "pipeline": 99,
-      "total_disponible": 257
+      "total_disponible": 253
     },
     "dientes": {
       "cargado": 152,
@@ -161,16 +161,6 @@
       "otras": {
         "BODEGA DROPI (Pirules)": 9,
         "Dropi Monterrey": 135
-      }
-    },
-    {
-      "producto_id": 47820,
-      "variante": "",
-      "bodega": "Bodega Principal Tijuana (Calle)",
-      "saldo": 2,
-      "otras": {
-        "BODEGA DROPI (Pirules)": 95,
-        "Dropi Monterrey": 61
       }
     }
   ]
