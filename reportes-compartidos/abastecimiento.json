@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-30T01:28:54",
+  "generado": "2026-12-31T01:28:15",
   "stock_export": {
-    "fecha": "2026-12-30T01:03:20",
+    "fecha": "2026-12-31T01:02:54",
     "antiguedad_horas": 0.4
   },
   "nota": "Backorder NO va aqui: se saca de Shopify (tags Dropi Sync Error) y la Mac lo consulta directo por su conector.",
@@ -37,70 +37,7 @@
       "unidades": 1
     }
   ],
-  "pipeline": [
-    {
-      "rem": 72,
-      "producto_id": 99168,
-      "producto": "bocinas",
-      "familia": null,
-      "unidades_pendientes": 51,
-      "estado": "en_transito",
-      "entregado_en_dropi": null,
-      "dias_esperando_carga": null,
-      "guias": [
-        "MELI"
-      ]
-    },
-    {
-      "rem": 73,
-      "producto_id": 99168,
-      "producto": "bocinas",
-      "familia": null,
-      "unidades_pendientes": 51,
-      "estado": "en_transito",
-      "entregado_en_dropi": null,
-      "dias_esperando_carga": null,
-      "guias": [
-        "MELI"
-      ]
-    },
-    {
-      "rem": 74,
-      "producto_id": 99168,
-      "producto": "bocinas",
-      "familia": null,
-      "unidades_pendientes": 51,
-      "estado": "en_transito",
-      "entregado_en_dropi": null,
-      "dias_esperando_carga": null,
-      "guias": [
-        "MELI"
-      ]
-    },
-    {
-      "rem": 75,
-      "producto_id": 47820,
-      "producto": "camara",
-      "familia": "camara",
-      "unidades_pendientes": 99,
-      "estado": "en_transito",
-      "entregado_en_dropi": null,
-      "dias_esperando_carga": null,
-      "guias": [
-        "JMX601166828650",
-        "JMX601163774965",
-        "JMX601161834225",
-        "JMX601161115446",
-        "JMX601154371433",
-        "JMX601154344582",
-        "JMX601136220115",
-        "JMX601159179325",
-        "JMX601163990654",
-        "JMX601163997221",
-        "JMX601166203901"
-      ]
-    }
-  ],
+  "pipeline": [],
   "discrepancias": [
     {
       "rem": 21,
@@ -133,8 +70,8 @@
   "totales_por_familia": {
     "camara": {
       "cargado": 154,
-      "pipeline": 99,
-      "total_disponible": 253
+      "pipeline": 0,
+      "total_disponible": 154
     },
     "dientes": {
       "cargado": 152,
